@@ -135,6 +135,8 @@ docs/superpowers/*
 /workspace/hooks/
 /workspace/home/
 /workspace/checkpoints/
+# Desktop 用户数据（运行时生成，包含浏览器缓存等）
+/workspace/desktop-user-data/
 # 运行时缓存 / 网关 / 看板状态（可重建）
 /workspace/models_dev_cache.json
 /workspace/channel_directory.json
